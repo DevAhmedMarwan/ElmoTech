@@ -29,8 +29,8 @@ export default function Header() {
     opacity-100
     transform-none
     ${scrolled 
-      ? "bg-[rgb(3,34,18)]"            // اللون لما تعمل scroll
-      : "bg-[rgba(255,255,255,0.18)]"} // اللون الأساسي قبل scroll
+      ? "bg-[rgb(3,34,18)]"         
+      : "bg-[rgba(255,255,255,0.18)]"}
   `}
 >
         <div className="logo">
@@ -40,19 +40,19 @@ export default function Header() {
         <nav>
           <ul className="flex gap-[1.25rem] items-center">
             <li className="font-[500] text-[1.25rem] text-white cursor-pointer">
-          <ScrollLink to="home" smooth={true} duration={600} offset={-120}>Home</ScrollLink>
+          <ScrollLink to="home" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Home</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-white cursor-pointer">
-            <ScrollLink to="features" smooth={true} duration={600} offset={-120}>Features</ScrollLink>
+            <ScrollLink to="features" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Features</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-white cursor-pointer">
-            <ScrollLink to="pricing" smooth={true} duration={600} offset={-120}>Pricing</ScrollLink>
+            <ScrollLink to="pricing" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Pricing</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-white cursor-pointer">
-            <ScrollLink to="faq" smooth={true} duration={600} offset={-120}>Faq</ScrollLink>
+            <ScrollLink to="faq" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Faq</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-white cursor-pointer">
-            <ScrollLink to="contact" smooth={true} duration={600} offset={-120}>Contact</ScrollLink>
+            <ScrollLink to="contact" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Contact</ScrollLink>
             </li>
           </ul>
         </nav>

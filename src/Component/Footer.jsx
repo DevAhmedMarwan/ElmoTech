@@ -17,19 +17,19 @@ export default function Footer() {
         <div>
           <ul className="flex gap-[1.25rem] items-center">
             <li className="font-[500] text-[1.25rem] text-[oklch(12.9%_.042_264.695)] cursor-pointer">
-              <ScrollLink to="home" smooth={true} duration={600} offset={-120}>Home</ScrollLink>
+              <ScrollLink to="home" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Home</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-[oklch(12.9%_.042_264.695)] cursor-pointer">
-              <ScrollLink to="features" smooth={true} duration={600} offset={-120}>Features</ScrollLink>
+              <ScrollLink to="features" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Features</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-[oklch(12.9%_.042_264.695)] cursor-pointer">
-              <ScrollLink to="pricing" smooth={true} duration={600} offset={-120}>Pricing</ScrollLink>
+              <ScrollLink to="pricing" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Pricing</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-[oklch(12.9%_.042_264.695)] cursor-pointer">
-              <ScrollLink to="faq" smooth={true} duration={600} offset={-120}>Faq</ScrollLink>
+              <ScrollLink to="faq" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Faq</ScrollLink>
             </li>
             <li className="font-[500] text-[1.25rem] text-[oklch(12.9%_.042_264.695)] cursor-pointer">
-              <ScrollLink to="contact" smooth={true} duration={600} offset={-120}>Contact</ScrollLink>
+              <ScrollLink to="contact" smooth={true} duration={600} offset={-120} spy={true} hashSpy={true}>Contact</ScrollLink>
             </li>
           </ul>
         </div>
