@@ -1,7 +1,6 @@
-import React from 'react'
-
-export default function ErrorPages() {
+const ErrorPages = () => {
   return (
     <div>ErrorPages</div>
   )
 }
+export default ErrorPages
