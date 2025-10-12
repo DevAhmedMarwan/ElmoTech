@@ -1,16 +1,14 @@
 import { Link } from "react-router";
 import { motion } from "framer-motion";
 const Banner = () => {
-  //Animation Home
   const floatAnimation = {
-    y: [0, -20, 0], // تتحرك للأعلى 20px وترجع
+    y: [0, -20, 0],
     transition: {
-      duration: 5, // مدة الحركة الكاملة
-      repeat: Infinity, // تكرار لا نهائي
+      duration: 5,
+      repeat: Infinity,
       ease: "easeInOut",
     },
   };
-  //Animation Home
   return (
     <div>
       {/* Home */}
