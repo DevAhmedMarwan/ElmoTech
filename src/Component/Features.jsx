@@ -89,6 +89,7 @@ const Features = () => {
           </motion.div>
         </div>
 
+        {/* ################################################## */}
         <div className="flex gap-6">
           {/* ====== الديف الأول - ييجي من الشمال ====== */}
           <motion.div
@@ -147,7 +148,7 @@ const Features = () => {
               ))}
             </motion.div>
 
-            {/* ====== الصور تحت الكور - ييجي من الشمال ====== */}
+            {/* ====== الصور تحت الكورة - ييجي من الشمال ====== */}
             <motion.div
               className="flex justify-end gap-3"
               initial={{ x: -80, opacity: 0 }}
@@ -175,7 +176,7 @@ const Features = () => {
 
           {/* ====== الديف الثاني - ييجي من اليمين ====== */}
           <motion.div
-            className="flex border border-[oklch(92.9%_.013_255.508)] rounded-[20px] !p-[20px]"
+            className="flex border border-[oklch(92.9%_.013_255.508)] rounded-[20px] !p-[20px] w-[850px] justify-between"
             initial={{ x: 80, opacity: 0 }}
             whileInView={{ x: 0, opacity: 1 }}
             transition={{ duration: 1, ease: "easeOut" }}

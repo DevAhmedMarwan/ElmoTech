@@ -14,7 +14,7 @@ const Pricing = () => {
         type: "spring",
         stiffness: 100,
         damping: 20,
-        staggerChildren: 0.1, // كل عنصر يظهر بعد التاني
+        staggerChildren: 0.1,
       },
     },
   };
@@ -45,10 +45,10 @@ const Pricing = () => {
           </h2>
         </div>
 
-        <div className="flex gap-4 justify-center">
+        <div className="flex gap-4 justify-between">
           {/* ===== كارت 1 ===== */}
           <motion.div
-            className="border border-[oklch(92.9%_.013_255.508)] relative rounded-[1.5rem] !p-[1.5rem] w-[487px] min-h-[668px] bg-white overflow-hidden"
+            className="border border-[oklch(92.9%_.013_255.508)] relative rounded-[1.5rem] !p-[1.5rem] min-w-[487px] min-h-[668px] bg-white overflow-hidden"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
@@ -123,7 +123,7 @@ const Pricing = () => {
 
           {/* ===== كارت 2 ===== */}
           <motion.div
-            className="border border-[oklch(92.9%_.013_255.508)] relative rounded-[1.5rem] !p-[1.5rem] w-[487px] min-h-[668px] bg-[#032212] overflow-hidden"
+            className="border border-[oklch(92.9%_.013_255.508)] relative rounded-[1.5rem] !p-[1.5rem] min-w-[487px] min-h-[668px] bg-[#032212] overflow-hidden"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
@@ -185,7 +185,7 @@ const Pricing = () => {
 
           {/* ===== كارت 3 ===== */}
           <motion.div
-            className="border border-[oklch(92.9%_.013_255.508)] w-[487px] min-h-[668px] rounded-[1.5rem] !p-[1.5rem] bg-white overflow-hidden relative"
+            className="border border-[oklch(92.9%_.013_255.508)] min-w-[487px] min-h-[668px] rounded-[1.5rem] !p-[1.5rem] bg-white overflow-hidden relative"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
